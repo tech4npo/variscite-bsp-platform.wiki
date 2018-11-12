@@ -6,3 +6,5 @@
 > `$ repo init -u https://github.com/varigit/variscite-bsp-platform.git -b sumo`
 
 > `$ repo sync -j4`
+
+Собрал SDK(toolchain) 2.5 - скрипт fslc-x11-glibc-x86_64-meta-toolchain-armv7at2hf-neon-toolchain-2.5.sh.
